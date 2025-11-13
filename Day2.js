@@ -214,7 +214,7 @@ const averageValue = average(nums);
 console.log(averageValue); // Output: 30
 
 
-// 5. pick certain keys from object
+// 3. pick certain keys from object
 const car = {
     make: "Toyota",
     model: "Camry",
@@ -227,6 +227,6 @@ const pick = (obj, keys) =>
     if (key in obj) acc[key] = obj[key];
     return acc;
   }, {});
-  
+
 const pickedCar = pick(car, ["make", "model"]);
 console.log(pickedCar); // Output: { make: "Toyota", model: "Camry" }
